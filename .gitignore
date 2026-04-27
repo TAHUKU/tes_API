@@ -1,0 +1,12 @@
+# Folder library (ukurannya raksasa, wajib diabaikan)
+node_modules/
+
+# File database lokal (biar data user kamu gak tersebar)
+database.sqlite
+
+# File rahasia (nanti kalau kamu pakai API Key atau Password Database luar)
+.env
+
+# Folder log atau sampah OS
+npm-debug.log*
+.DS_Store
